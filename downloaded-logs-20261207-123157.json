@@ -1,0 +1,527 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "ux4921l@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-14T10:09:50.556303466Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.buckets.create",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.create",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketOwner",
+              "member": "projectEditor:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketOwner",
+              "member": "projectOwner:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketReader",
+              "member": "projectViewer:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyObjectOwner",
+              "member": "projectEditor:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyObjectOwner",
+              "member": "projectOwner:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyObjectReader",
+              "member": "projectViewer:ub-euw1-prj-cloudera-lab"
+            }
+          ]
+        }
+      },
+      "request": {
+        "defaultObjectAcl": {
+          "@type": "type.googleapis.com/google.iam.v1.Policy",
+          "bindings": [
+            {
+              "role": "roles/storage.legacyObjectReader",
+              "members": [
+                "projectViewer:ub-euw1-prj-cloudera-lab"
+              ]
+            },
+            {
+              "role": "roles/storage.legacyObjectOwner",
+              "members": [
+                "projectOwner:ub-euw1-prj-cloudera-lab",
+                "projectEditor:ub-euw1-prj-cloudera-lab"
+              ]
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "tze37eeupzcs",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-07-14T10:09:50.544437217Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-14T10:09:52.782776724Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "ux4921l@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-16T09:29:52.181731987Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.buckets.update",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.update",
+          "granted": true,
+          "resourceAttributes": {}
+        },
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "s1rsseec88br",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-07-16T09:29:52.173045656Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-16T09:29:53.457725970Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "ux4921l@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-16T09:32:06.078360052Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectViewer",
+              "member": "allUsers"
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "byrvsrebuezs",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-07-16T09:32:06.065893791Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-16T09:32:06.618206394Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "jrgarciah@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-16T11:15:17.882755667Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.admin",
+              "member": "user:jesus.fernandez@kyndryl.com"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectAdmin",
+              "member": "user:jesus.fernandez@kyndryl.com"
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "19spa44e1a2ka",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-07-16T11:15:17.871080097Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-16T11:15:18.611218531Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "jrgarciah@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-16T11:18:42.690396727Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.admin",
+              "member": "user:ismaelyuste@google.com"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectAdmin",
+              "member": "user:ismaelyuste@google.com"
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1xd6kf5e69o7k",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-07-16T11:18:42.675585430Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-16T11:18:43.832726536Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "jrgarciah@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-23T10:48:46.160216913Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectCreator",
+              "member": "user:jorge.arce.marino@kyndryl.com"
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "6g0ub2e7qp8h",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-07-23T10:48:46.144757120Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-23T10:48:47.943269264Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "jrgarciah@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-07-23T10:49:06.559458960Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.setIamPermissions",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.admin",
+              "member": "user:jorge.arce.marino@kyndryl.com"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.objectAdmin",
+              "member": "user:jorge.arce.marino@kyndryl.com"
+            },
+            {
+              "action": "REMOVE",
+              "role": "roles/storage.objectCreator",
+              "member": "user:jorge.arce.marino@kyndryl.com"
+            }
+          ]
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "97at9se8f0kj",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-07-23T10:49:06.546852938Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-23T10:49:07.609305610Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "aluengon@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:14:29.544915215Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.buckets.update",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        },
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.buckets.update",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "15x534of25t1e4",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:14:29.537846375Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-12-04T16:14:30.507630273Z"
+  }
+]
