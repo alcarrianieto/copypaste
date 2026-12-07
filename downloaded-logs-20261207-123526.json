@@ -1,0 +1,144 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "service-910636325663@dataproc-accounts.iam.gserviceaccount.com"
+      },
+      "requestMetadata": {
+        "callerIp": "private",
+        "callerSuppliedUserAgent": "google-cloud-dataproc-server/20260624-195941-PDT-prod Google-API-Java-Client/1.35.2 Google-HTTP-Java-Client/unknown-version (gzip)",
+        "requestAttributes": {
+          "time": "2026-07-08T09:02:23.602264714Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.buckets.create",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/dataproc-staging-europe-west1-910636325663-iryaikwq",
+          "permission": "storage.buckets.create",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/dataproc-staging-europe-west1-910636325663-iryaikwq",
+      "serviceData": {
+        "@type": "type.googleapis.com/google.iam.v1.logging.AuditData",
+        "policyDelta": {
+          "bindingDeltas": [
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketOwner",
+              "member": "projectEditor:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketOwner",
+              "member": "projectOwner:ub-euw1-prj-cloudera-lab"
+            },
+            {
+              "action": "ADD",
+              "role": "roles/storage.legacyBucketReader",
+              "member": "projectViewer:ub-euw1-prj-cloudera-lab"
+            }
+          ]
+        }
+      },
+      "request": {
+        "defaultObjectAcl": {
+          "bindings": [
+            {
+              "role": "roles/storage.legacyObjectReader",
+              "members": [
+                "projectViewer:ub-euw1-prj-cloudera-lab"
+              ]
+            },
+            {
+              "members": [
+                "projectOwner:ub-euw1-prj-cloudera-lab",
+                "projectEditor:ub-euw1-prj-cloudera-lab"
+              ],
+              "role": "roles/storage.legacyObjectOwner"
+            }
+          ],
+          "@type": "type.googleapis.com/google.iam.v1.Policy"
+        }
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1sy19s2edo7xm",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "dataproc-staging-europe-west1-910636325663-iryaikwq",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-07-08T09:02:23.592443426Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-07-08T09:02:25.786613797Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "aluengon@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:12:49.746050507Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.buckets.update",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/dataproc-staging-europe-west1-910636325663-iryaikwq",
+          "permission": "storage.buckets.update",
+          "granted": true,
+          "resourceAttributes": {}
+        },
+        {
+          "resource": "projects/_/buckets/dataproc-staging-europe-west1-910636325663-iryaikwq",
+          "permission": "storage.buckets.setIamPolicy",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/dataproc-staging-europe-west1-910636325663-iryaikwq",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1thjbzpe2vo7i",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "dataproc-staging-europe-west1-910636325663-iryaikwq",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:12:49.734666627Z",
+    "severity": "NOTICE",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Factivity",
+    "receiveTimestamp": "2026-12-04T16:12:50.384044988Z"
+  }
+]

@@ -1,0 +1,2184 @@
+[
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:20:22.699013397Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AEM5jnFN_F3C_qwEuUktYR7LeXq1gBm2VaO_ij09JCgKxrxjH2RsgnPxiL_ljkqrwhw6Bx-t"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1mjsa0sf1tdye2",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:20:22.524743819Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:20:24.014571519Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:20:25.893625063Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1yj3piyf1gxw32",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:20:25.669456078Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:20:27.425670124Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:20:27.596903495Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "3w1ufze67j27",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:20:27.405574895Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:20:28.291231810Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:21.296384472Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AEM5jnGy2S0PoziqW0AQ5Yao5VuzEFYJ1mssMJrWWvNzFn_4-rWpYdaS-4If94xLOP3xYNDk"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "8y1afgevvx9w",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:21.098410102Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:22.842950183Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:21.388714615Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1ttn0x4f229u2s",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:21.179107303Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:21.844165773Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:36.498134721Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg3f9y7Wv0YaKqWtzcv27Em8F9fwN2o5SDMr3vUzuAUo_r08shlRCrobN-cPlfmqjtnB"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "go6e95f2d07f8",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:36.316923859Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:38.576610937Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:36.887886523Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "jqbnn7egqchu",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:36.636139173Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:37.737589113Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:37.289705195Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1ggliqte5bgvw",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:37.093554772Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:38.819169785Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "jo...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "83.45.174.235",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:38.387225048Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1acianndv5t3",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:38.220572287Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:38.453914738Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:58.197601601Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg0qs9RPAmgCROcv0JjzH21q5EYJPkbgiPbUEAnMSJkQIn1tpF0jfqChSx4iygWrvSKi"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1pc85orf1ssmvc",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:58.007815739Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:59.901581653Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:58.292333463Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "vdigv7f1ink5j",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:58.120585793Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:58.795216171Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "lu...0@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:21:59.187603766Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "kbgz8rf1twsw5",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:21:58.982585773Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:21:59.330171635Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "cl...a@ky...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:22:12.900684809Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg18d36a4CSgEf4sKvGbr0pUZIQ4SAhYxqdtEPkHojfD_F00CqwY1XUVwUbJNqEjBB7TZzrgaaU"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "gyp9nkf1t4t67",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T16:22:12.726538620Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:22:13.757855905Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "cl...a@ky...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:22:13.103113571Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1syvwz9f1tw3ep",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:22:12.915654423Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:22:13.676728833Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "cl...a@ky...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:22:13.505501566Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1fxy1j5e97xfd",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T16:22:13.320595833Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:22:14.385597760Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "al...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:23:28.287291074Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg0fCKnOydAylz82H8Q7fjm6aR8dF-LSYUkE8LHOiS0qK4tIWMDbVR8KBRAfuqF_UjI"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "7sod27e20jd9",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T16:23:28.120540661Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:23:29.754427180Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "al...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:23:28.289626612Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1pn4wnvf1rz7cd",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:23:28.138193226Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:23:28.677857135Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "al...o@gm...m does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "165.85.231.212",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:23:28.809978337Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "q3zqwlf1vaf63",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:23:28.633358265Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:23:29.893056024Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "siena.martinez@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:34:01.979908669Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/260725_IYV/SPARK_V01/code/exportar_salidas.py",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/260725_IYV/SPARK_V01/code/exportar_salidas.py",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "tzde5ie10do4",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:34:01.965776609Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:34:02.174173188Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "siena.martinez@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:35:32.998352930Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1hvb93kf1ttdrx",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:35:32.987255441Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:35:33.811239232Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "dbermsim@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:36:03.811461357Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1izjr8ef1hrt49",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T16:36:03.798951858Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:36:03.997735286Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "siena.martinez@unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "24.206.127.152",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T16:36:19.306866718Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/epica/dig_dts_persona_perfil_dia/fec_dato=2026-11-10/dig_dts_persona_perfil_dia.parquet",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "udcrjf17rmzm",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T16:36:19.295669707Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T16:36:19.964361885Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "dbermsim@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T17:38:57.378607517Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/260731_IYV/RD_V33/gld.db/dig_dts_feedback_conversaciones/part-00000.parquet",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/260731_IYV/RD_V33/gld.db/dig_dts_feedback_conversaciones/part-00000.parquet",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1js68asf1y1x86",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T17:38:57.367527997Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T17:38:57.986617964Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "dbermsim@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T17:39:51.451357935Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/260731_IYV/RD_V33/gld.db/dig_dts_feedback_conversaciones/fec_dato=2026-07-31/part-00000.parquet",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/260731_IYV/RD_V33/gld.db/dig_dts_feedback_conversaciones/fec_dato=2026-07-31/part-00000.parquet",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "le7x1seqogi4",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T17:39:51.441524086Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T17:39:52.281065796Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "dbermsim@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T17:40:15.876834257Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/final/final.zip",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/final/final.zip",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "19jdyjnf1jni4b",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T17:40:15.867007769Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T17:40:16.402048391Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {},
+      "authenticationInfo": {
+        "principalEmail": "dbermsim@ext.unicaja.es"
+      },
+      "requestMetadata": {
+        "callerIp": "162.10.195.194",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36 Edg/157.0.0.0,gzip(gfe),gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:10:28.658866863Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/260723_IYV/260723_18_52_error.txt",
+          "permission": "storage.objects.get",
+          "granted": true,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/260723_IYV/260723_18_52_error.txt",
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1g6mn8ff2giqxw",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T18:10:28.647151340Z",
+    "severity": "INFO",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:10:28.931369956Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "91.151.108.234",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:57:29.023529361Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg2emexQrNPhBtNS_az0YL47ddoZT1s6xZPRGZ0-d1myIsgWJaM2Fjm_5cuEefY2znoE"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1kcojhie5xozf",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T18:57:29.015491948Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:57:31.239563840Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "91.151.108.234",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:57:34.247497517Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg3vAtu9n---pZLOpY0r_21sFMRM275PzboMH11ehmxICQ8VeQJy2WGxmXvc3nsDGgVwfVwS9sk"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "17ujfx8f1uxebm",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T18:57:34.241061257Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:57:35.254478584Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "91.151.108.234",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:57:37.853917644Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg1WzvE33P5Y-6XNTF5a6sMluZpWUBFFnI7wtzoOIC2OETS7YuuQe_BjWNrrC4D0P1Zk"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1g6s4mif1gidgo",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T18:57:37.846577525Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:57:38.393879196Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "91.151.108.234",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:57:49.055006004Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg11n-ZCm9nv0VlfW-Set3a4yMYJdZVHM3Vx9fF06_N8dBoAC9gNwWLLxVu-6CWioVJCoZEs8pI"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "o54xjcf195h27",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T18:57:49.048625573Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:57:49.341058614Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "91.151.108.234",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:57:50.375198867Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg27eHk4fT0lEOZGNJvB8BrT4majkUzihOiWBwIqG0Y_zEeWyT3vXi6FFi3TqZ79awKw"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "154dtopf1ejy3t",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T18:57:50.367160859Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:57:51.373082994Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a02:9130:fc17:aad7:f587:7719:943c:7098",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/157.0.8103.37 Mobile/15E148 Safari/604.1,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T18:58:50.287456154Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg2vYSxvntkIQGzVEY2CibERRosn5xNEgirsqbP5rB90hC3BChPH-UQxl_6MjYgdMm4m"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1et5a64cbbc",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T18:58:50.279123924Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T18:58:50.948499714Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a02:9130:fc17:aad7:f587:7719:943c:7098",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 27_2_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/157.0.8103.37 Mobile/15E148 Safari/604.1,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T19:50:11.421489419Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg2NlOxxGBZWNzNiadcW-g-OVQZunvyge9V6wpBIiVnz0c7xiqihoqq2ENbT2tQ8BIZbJvKCNgI"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "5m4lvef18dzhw",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T19:50:11.411037650Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T19:50:12.430495902Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a01:111:f400:7e8a::100",
+        "callerSuppliedUserAgent": "gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:06:24.143726790Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg0G4iJiI9OoL53WevRINXSOWtpT7eCMimWWUoXMpg5VbHx_8IHnJQpj4-0neeSOkleHsauAvVQ"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "abgx75f1mnims",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T21:06:24.134715801Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:06:25.320472859Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "163.116.169.230",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:06:24.766463602Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg2HpU2_6xEdEIfkhylbht1cM0OQBLZraRbsUgi99LN6hR9bcKQ6FwsKL3rP5pkrNq3hJwISTNA"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1ha63syf1glwr9",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T21:06:24.760038733Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:06:26.219601462Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "135.232.20.49",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:06:42.006801276Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AEM5jnHu28vy9IvHv5Tk-enZePJWd-BckuxgYjwhKY97uIdXVvHPZBaFWgNWjcLIYCnRAyFb"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "17vso1ff1w25xz",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T21:06:41.998879167Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:06:42.420806197Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "163.116.169.230",
+        "callerSuppliedUserAgent": "curl/8.22.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:07:34.860446702Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AEM5jnH-8ZKvGHddV0DKTAFZ62rAnUjFOlNVNOFj2EnlEF5VaYa6PiWinA23Ki68Xk-AJJiv"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "6ouulwf1ff16a",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T21:07:34.853156082Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:07:36.003961320Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "163.116.169.230",
+        "callerSuppliedUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:07:52.976179639Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg3haGAtcRdqC_GUy_Y8oHhtR1dr0whx2oGrnZpxrWmUsf3eJDCYKFw4DwllKhjFYEQvU72q_ps"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "mi9rejf16vhlf",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T21:07:52.964912918Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:07:53.638858008Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a0c:5a82:c0b:4b01::b660",
+        "callerSuppliedUserAgent": "curl/8.22.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T21:48:39.970923901Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AEM5jnFZHcBB3FTTlKkKk4D6QF2pdO49LGnznQfTyDAPlXgs7SsD7f9toh6Rs8CpBtlNwMub"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1q5jyuif23fkzf",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T21:48:39.962274861Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:48:41.767511986Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab/objects/RUTA_DEL_OBJETO' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a0c:5a82:c0b:4b01::b660",
+        "callerSuppliedUserAgent": "curl/8.22.0",
+        "requestAttributes": {
+          "time": "2026-12-04T21:49:04.819501448Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        },
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/RUTA_DEL_OBJETO",
+          "permission": "storage.objects.get",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/RUTA_DEL_OBJETO",
+      "metadata": {
+        "session_id": "AEM5jnGO2jqTizvHoevH3XJfk4R2D4VRvUgd7WqUKhbXdntV4_VGGd5oVq41XgkDnhJZBNmO"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "j5ko4df1fpbof",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T21:49:04.813490238Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:49:05.271921377Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab/objects/260716_IYV/Data sintetica.zip' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "2a0c:5a82:c0b:4b01::b660",
+        "callerSuppliedUserAgent": "curl/8.22.0",
+        "requestAttributes": {
+          "time": "2026-12-04T21:50:16.231536260Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/260716_IYV/Data sintetica.zip",
+          "permission": "storage.objects.get",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/260716_IYV/Data sintetica.zip",
+      "metadata": {
+        "session_id": "AEM5jnEVqPw__Tw3aG6oXFWw6TESqUTONtvmYg83ZzeIA0viNy_yEdqE4YB46XlVvaSM8nPD"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "19uanixf21xkry",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab",
+        "location": "europe-west1"
+      }
+    },
+    "timestamp": "2026-12-04T21:50:16.218705248Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T21:50:17.437384191Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "gce-internal-ip",
+        "callerSuppliedUserAgent": "curl/8.23.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T22:02:45.188783209Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg3_6pmb4aogg30ce3Yze-prSrKYTBbyIduy5ESKwGY3DwPXAgGEc8PCHkd3NEzR6qN0JHv7hns"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "n1hc9qdmyeg",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T22:02:45.179600839Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T22:02:45.416007409Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.list access to the Google Cloud Storage bucket. Permission 'storage.objects.list' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "gce-internal-ip",
+        "callerSuppliedUserAgent": "curl/8.23.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T22:07:18.429926430Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.list",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab",
+          "permission": "storage.objects.list",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab",
+      "metadata": {
+        "session_id": "AFy3sg2Es3lkvEOOF-KyktSWcqPDGsDsc5bmJ0Hztxtz1Zm2vT5RcUSJQrA1JukmVpCxPhUh"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1sdzw0kdzjtk",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "location": "europe-west1",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T22:07:18.420471954Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T22:07:19.344950185Z"
+  },
+  {
+    "protoPayload": {
+      "@type": "type.googleapis.com/google.cloud.audit.AuditLog",
+      "status": {
+        "code": 7,
+        "message": "Anonymous caller does not have storage.objects.get access to the Google Cloud Storage object. Permission 'storage.objects.get' denied on resource '//storage.googleapis.com/projects/_/buckets/ub-bk-cloudera-lab/objects/log_2.txt' (or it may not exist)."
+      },
+      "authenticationInfo": {},
+      "requestMetadata": {
+        "callerIp": "gce-internal-ip",
+        "callerSuppliedUserAgent": "curl/8.23.0,gzip(gfe)",
+        "requestAttributes": {
+          "time": "2026-12-04T22:09:27.894852281Z",
+          "auth": {}
+        },
+        "destinationAttributes": {}
+      },
+      "serviceName": "storage.googleapis.com",
+      "methodName": "storage.objects.get",
+      "authorizationInfo": [
+        {
+          "resource": "projects/_/buckets/ub-bk-cloudera-lab/objects/log_2.txt",
+          "permission": "storage.objects.get",
+          "granted": false,
+          "resourceAttributes": {}
+        }
+      ],
+      "resourceName": "projects/_/buckets/ub-bk-cloudera-lab/objects/log_2.txt",
+      "metadata": {
+        "session_id": "AFy3sg3wBMWzMQdKI8t8QQF6VneYcVHfqyIbwdeoMpQfZBorbHitOvfcFCj76EExp7gJ0Dd0EXCJeMA"
+      },
+      "resourceLocation": {
+        "currentLocations": [
+          "europe-west1"
+        ]
+      }
+    },
+    "insertId": "1k22mscf1gg7tm",
+    "resource": {
+      "type": "gcs_bucket",
+      "labels": {
+        "location": "europe-west1",
+        "project_id": "ub-euw1-prj-cloudera-lab",
+        "bucket_name": "ub-bk-cloudera-lab"
+      }
+    },
+    "timestamp": "2026-12-04T22:09:27.886399031Z",
+    "severity": "ERROR",
+    "logName": "projects/ub-euw1-prj-cloudera-lab/logs/cloudaudit.googleapis.com%2Fdata_access",
+    "receiveTimestamp": "2026-12-04T22:09:29.174003432Z"
+  }
+]
