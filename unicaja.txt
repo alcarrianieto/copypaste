@@ -13,3 +13,23 @@ resource.labels.bucket_name="NOMBRE_DE_TU_BUCKET"
 logName:"googleapis.com%2Fdata_access"
 timestamp >= "2026-07-01T00:00:00Z"
 protoPayload.methodName:("storage.objects.get" OR "storage.objects.list")
+
+
+1. Query para ver el número exacto de accesos por día (MQL)
+
+fetch gcs_bucket
+| metric 'googleapis.com'
+| filter (resource.bucket_name == 'NOMBRE_DE_TU_BUCKET')
+| align delta(1d)
+| every 1d
+| group_by [metric.method, metric.response_code], [value_request_count_aggregate: aggregate(value.request_count)]
+
+
+2. Query para ver el volumen de datos descargados por día (MQL)
+
+fetch gcs_bucket
+| metric 'googleapis.com'
+| filter (resource.bucket_name == 'NOMBRE_DE_TU_BUCKET')
+| align delta(1d)
+| every 1d
+| group_by [], [value_sent_bytes_count_aggregate: aggregate(value.sent_bytes_count)]
