@@ -8,3 +8,8 @@ logName:"googleapis.com%2Factivity"
   protoPayload.methodName="storage.setIamPermissions"
 )
 
+resource.type="gcs_bucket"
+resource.labels.bucket_name="NOMBRE_DE_TU_BUCKET"
+logName:"googleapis.com%2Fdata_access"
+timestamp >= "2026-07-01T00:00:00Z"
+protoPayload.methodName:("storage.objects.get" OR "storage.objects.list")
