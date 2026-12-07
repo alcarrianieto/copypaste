@@ -1,0 +1,10 @@
+resource.type="gcs_bucket"
+resource.labels.bucket_name="NOMBRE_DE_TU_BUCKET"
+logName:"googleapis.com%2Factivity"
+(
+  protoPayload.methodName="storage.buckets.create" OR
+  protoPayload.methodName="storage.buckets.update" OR
+  protoPayload.methodName="storage.buckets.patch" OR
+  protoPayload.methodName="storage.setIamPermissions"
+)
+
