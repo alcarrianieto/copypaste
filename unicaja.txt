@@ -33,3 +33,10 @@ fetch gcs_bucket
 | align delta(1d)
 | every 1d
 | group_by [], [value_sent_bytes_count_aggregate: aggregate(value.sent_bytes_count)]
+
+promql
+
+sum by (method, response_code) (increase(storage_googleapis_com:api_request_count{bucket_name="NOMBRE_DE_TU_BUCKET"}[1d]))
+
+sum(increase(storage_googleapis_com:network_sent_bytes_count{bucket_name="NOMBRE_DE_TU_BUCKET"}[1d]))
+
